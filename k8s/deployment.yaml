@@ -12,7 +12,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: <+artifact.image>
+          image: {{.Values.image}}
           ports: [{ containerPort: 2121 }]
 ---
 apiVersion: v1
